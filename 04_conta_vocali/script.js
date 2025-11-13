@@ -3,6 +3,18 @@
 const word = "javascript";
 
 // Dichiara la funzione qui.
+function countVowels(word) {
+  const vocali = "aai";
+  let contatore = 0;
+  for (let i = 0; i < word.length; i++) {
+    if (vocali.includes(word[i])) {
+      contatore++;
+    }
+  }
+  return contatore;
+}
+console.log(countVowels("javaScript"));
+console.log();
 
 // Invoca la funzione qui e stampa il risultato in console
 
